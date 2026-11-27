@@ -1,0 +1,12 @@
+{
+  "parameters": {
+    "model__learning_rate": 0.09904652503811057,
+    "model__max_depth": 4,
+    "model__max_features": 0.75,
+    "model__min_samples_leaf": 8,
+    "model__n_estimators": 100,
+    "model__subsample": 0.8763750952409863
+  },
+  "inner_selection_score": 0.8211111111111111,
+  "objective": "f1"
+}

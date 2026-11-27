@@ -12,7 +12,7 @@ if __name__=='__main__':
     assert [row[0] for row in definitions]==FEATURES
     assert len(set(row[1] for row in definitions))==24
     metrics=pd.read_csv(ROOT/'04_Results/regression_fixed_24.csv')
-    assert len(metrics)==42 and not metrics.duplicated(['dataset','split','model']).any()
+    assert len(metrics)==21 and not metrics.duplicated(['dataset','split','model']).any()
     assert set(metrics.model)==set(MODELS)
     reference=pd.read_csv(ROOT/'04_Results/fixed_parameter_reference.csv')
     merged=metrics.merge(reference,on=['dataset','split','model'],suffixes=('','_ref'),validate='one_to_one')
@@ -34,4 +34,4 @@ if __name__=='__main__':
     try:descriptors(bad)
     except ValueError:pass
     else:raise AssertionError('Zero collector distance was not rejected')
-    print('Verified: seven models, 24 abbreviated inputs, 42 metrics, both classifier modes and bounded candidates.')
+    print('Verified: seven models, 24 abbreviated inputs, 21 metrics, both classifier modes and bounded candidates.')

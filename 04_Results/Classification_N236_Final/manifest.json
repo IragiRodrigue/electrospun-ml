@@ -1,0 +1,72 @@
+{
+  "fingerprint": "98ec47ce30c14d39074d2ded79e134199670532de23aeff6999bea58834a5302",
+  "created_utc": "2026-11-27T07:55:58.083666+00:00",
+  "config": {
+    "task": "classification",
+    "data_dir": "D:\\Electrospinning_Manuscript_20261013\\08_RINENG_Revision_20261127\\07_Public_Repository\\06_Data",
+    "reg_datasets": "N236,N252",
+    "reg_file": null,
+    "clf_file": "D:\\Electrospinning_Manuscript_20261013\\08_RINENG_Revision_20261127\\06_Data\\dataset_236_plus44.xlsx",
+    "reg_models": "ETR,HGB,RF,GB,GB_HUBER,ADA,XGB",
+    "clf_models": "GB,SVC",
+    "clf_targets": "bead_flag,thick_flag",
+    "test_sizes": "0.20,0.30,0.25",
+    "trials": 60,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "outer_repeats": 1,
+    "regression_score": "r2",
+    "classification_score": "f1",
+    "device": "cpu",
+    "jobs": 4,
+    "group_column": null,
+    "seed": 42,
+    "smoke_test": false,
+    "check_device": false
+  },
+  "data_hashes": {
+    "D:\\Electrospinning_Manuscript_20261013\\08_RINENG_Revision_20261127\\06_Data\\dataset_236_plus44.xlsx": "4b4bab296f24df0d8218ecc3861d23de65262b23f5c4bb23ab5a986eaed91fc7"
+  },
+  "features": [
+    "polymer_total_wv_pct",
+    "collector_distance_cm",
+    "applied_voltage_kv",
+    "flow_rate_ml_h",
+    "temperature_c",
+    "humidity_rh_pct",
+    "field_kv_cm",
+    "solvent_2_ratio",
+    "polymer_1_share",
+    "mix_eps",
+    "mix_bp",
+    "mix_surf",
+    "mix_visc",
+    "mix_dipole",
+    "mix_dens",
+    "mix_hsp_d",
+    "mix_hsp_p",
+    "mix_hsp_h",
+    "hansen_Ra",
+    "pol_mw_kda",
+    "pol_dens",
+    "pol_tg_c",
+    "pol_polyelec",
+    "hsp_hbond_diff"
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.2.3",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  },
+  "code_hashes": {
+    "optimize.py": "b6724081e4e9191d5ed8d083b9e46e0fa4ef3bfe0824cffc544b01b028e0b6ce",
+    "models.py": "1b5cf922a025689e4a651086299b1c0ef81635e9cf80f72f2c10428d04338cd5",
+    "protocol.py": "0652e198016d702cc2c1b6120529178b29e23e79bb04c1422a8bc8066a465813"
+  },
+  "actual_xgb_device": "cpu",
+  "interpretation": "Evaluation exploratoire sur jeux deja prepares. La CV imbriquee ne corrige pas la selection anterieure des donnees selon leur cible."
+}

@@ -35,7 +35,7 @@ if __name__=='__main__':
     first[['source_row','sem_id','sample_name','diameter_nm','screen_abs_error_nm']].to_csv(ROOT/'04_Results/reconstructed_screen_ranking.csv',index=False)
     report=dict(N_full=len(full),initial_block=134,later_block=len(later),excluded=17,base=len(base),screen_features=len(SCREEN_FEATURES),response_informed=True)
     lineage=[]
-    for count,label,filename in [(44,'N236','dataset_236_plus44.xlsx'),(60,'N252','dataset_252_plus60.xlsx')]:
+    for count,label,filename in [(44,'N236','dataset_236_plus44.xlsx')]:
         selection=pd.concat([base,first.iloc[:count]],ignore_index=True)
         archived=pd.read_excel(ROOT/'06_Data'/filename)
         # Original row identity plus response: no assumed independent cohort.
@@ -50,11 +50,9 @@ if __name__=='__main__':
             reconstructed_source_rows=selection.source_row.astype(int).tolist(),source_rows=archived_ids,
             reconstructed_only=sorted(set(selection.source_row)-set(archived_ids)),
             archived_only=sorted(set(archived_ids)-set(selection.source_row)))
-        for _,r in matched.iterrows():lineage.append(dict(dataset=label,source_row=int(r.source_row),selection_branch='base_192' if r.source_row>=134 else f'archived_addition_{count}',diameter_nm=float(r.diameter_nm)))
-    report['N236_contained_in_N252']=set(report['N236']['source_rows'])<=set(report['N252']['source_rows'])
+        for cohort_row,r in matched.iterrows():lineage.append(dict(dataset=label,cohort_row=int(cohort_row),cohort_excel_row=int(cohort_row)+2,source_row=int(r.source_row),selection_branch='base_192' if r.source_row>=134 else f'archived_addition_{count}',diameter_nm=float(r.diameter_nm)))
     (ROOT/'04_Results/historical_curation_audit.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
     pd.DataFrame(lineage).to_csv(ROOT/'04_Results/historical_curation_lineage.csv',index=False)
-    print({k:v for k,v in report.items() if k not in ['N236','N252']},flush=True)
-    print({k:v['record_identity_matches_archive'] for k,v in report.items() if k in ['N236','N252']},flush=True)
-    if not all(report[k]['record_identity_matches_archive'] for k in ['N236','N252']):
-        print('Reconstruction differs at the archived N252 boundary. Original cohort membership is preserved in the lineage file; no records are substituted.',flush=True)
+    print({k:v for k,v in report.items() if k not in ['N236']},flush=True)
+    print({k:v['record_identity_matches_archive'] for k,v in report.items() if k in ['N236']},flush=True)
+    assert report['N236']['record_identity_matches_archive']

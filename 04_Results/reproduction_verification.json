@@ -1,5 +1,5 @@
 {
-  "cases": 42,
+  "cases": 21,
   "max_absolute_difference": {
     "CV_R2": 0.0,
     "CV_MAE": 8.526512829121202e-14,
@@ -15,5 +15,6 @@
     "GB_HUBER",
     "ADA",
     "XGB"
-  ]
+  ],
+  "scope": "N236 only; corresponding values reproduce the archived fixed comparisons"
 }

@@ -1,4 +1,4 @@
-"""Reproduce all 42 retained fixed-parameter results, predictions and deployment models."""
+"""Reproduce the 21 fixed-parameter comparisons on the retained N236 dataset."""
 import os
 for key in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS']:
     os.environ.setdefault(key,'1')
@@ -42,15 +42,15 @@ def case(n,suffix,size):
 
 if __name__=='__main__':
     OUT.mkdir(exist_ok=True)
-    results=Parallel(n_jobs=3)(delayed(case)(n,suffix,size) for n,suffix in [(236,'plus44'),(252,'plus60')] for size in [.2,.3,.25])
+    results=Parallel(n_jobs=3)(delayed(case)(n,suffix,size) for n,suffix in [(236,'plus44')] for size in [.2,.3,.25])
     metrics=pd.DataFrame([row for rows,_ in results for row in rows])
     predictions=pd.DataFrame([row for _,rows in results for row in rows])
     reference=pd.read_csv(OUT/'fixed_parameter_reference.csv')
     check=metrics.merge(reference,on=['dataset','split','model'],suffixes=('','_reference'),validate='one_to_one')
-    assert len(check)==42
+    assert len(check)==21
     for col in ['CV_R2','CV_MAE','Test_R2','Test_MAE','Test_RMSE']:
         assert np.allclose(check[col],check[col+'_reference'],rtol=0,atol=1e-7),(col,float(abs(check[col]-check[col+'_reference']).max()))
     metrics.to_csv(OUT/'regression_fixed_24.csv',index=False)
     predictions.to_csv(OUT/'regression_predictions_24.csv',index=False)
-    (OUT/'reproduction_verification.json').write_text(json.dumps(dict(cases=42,max_absolute_difference={col:float(abs(check[col]-check[col+'_reference']).max()) for col in ['CV_R2','CV_MAE','Test_R2','Test_MAE','Test_RMSE']},model_order=MODELS),indent=2))
-    print('All 42 fixed-parameter comparisons reproduced and verified.',flush=True)
+    (OUT/'reproduction_verification.json').write_text(json.dumps(dict(cases=21,max_absolute_difference={col:float(abs(check[col]-check[col+'_reference']).max()) for col in ['CV_R2','CV_MAE','Test_R2','Test_MAE','Test_RMSE']},model_order=MODELS),indent=2))
+    print('All 21 fixed-parameter comparisons reproduced and verified.',flush=True)

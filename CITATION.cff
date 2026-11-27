@@ -1,13 +1,19 @@
 cff-version: 1.2.0
 message: "Please cite this versioned research code and data package."
 title: "ElectroSpinML: physicochemical modeling of electrospun fiber diameter and morphology"
-version: "0.1.0"
+version: "0.1.1"
 date-released: "2026-11-27"
 type: software
 authors:
-  - name: "Iragi Rodrigue Maheshe"
-  - name: "Kyoungin Kang"
-  - name: "Chan Hee Park"
+  - family-names: "Maheshe"
+    given-names: "Iragi Rodrigue"
+    affiliation: "Jeonbuk National University"
+  - family-names: "Kang"
+    given-names: "Kyoungin"
+    affiliation: "Jeonbuk National University"
+  - family-names: "Park"
+    given-names: "Chan Hee"
+    affiliation: "Jeonbuk National University"
 repository-code: "https://github.com/IragiRodrigue/electrospun-ml"
 url: "https://github.com/IragiRodrigue/electrospun-ml"
 abstract: "Auditable seven-model, 24-input electrospinning benchmark with explicit response-informed cohort limitations and a local recipe application."

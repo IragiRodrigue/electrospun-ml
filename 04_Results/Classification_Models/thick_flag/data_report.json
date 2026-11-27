@@ -1,9 +1,9 @@
 {
-  "source_file": "D:\\ai_ml\\lab_hpo_24\\data\\dataset_258_coherent.xlsx",
+  "source_file": "D:\\Electrospinning_Manuscript_20261013\\08_RINENG_Revision_20261127\\06_Data\\dataset_236_plus44.xlsx",
   "target": "thick_flag",
   "label_source": "diameter_nm",
-  "N_loaded": 258,
-  "N_used": 258,
+  "N_loaded": 236,
+  "N_used": 236,
   "N_excluded": 0,
   "group_column": null,
   "features": [
@@ -34,7 +34,7 @@
   ],
   "missing_values_in_features": 0,
   "class_counts": {
-    "0": 218,
-    "1": 40
+    "0": 215,
+    "1": 21
   }
 }

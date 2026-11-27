@@ -1,0 +1,9 @@
+{
+  "parameters": {
+    "model__C": 4.661686413912769,
+    "model__class_weight": "balanced",
+    "model__gamma": 0.034702669886504146
+  },
+  "inner_selection_score": 0.7882716049382715,
+  "objective": "f1"
+}

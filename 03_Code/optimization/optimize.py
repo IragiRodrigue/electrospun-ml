@@ -32,7 +32,7 @@ def arguments():
     p.add_argument('--task',choices=['all','regression','classification'],default='all')
     p.add_argument('--data-dir',type=Path,default=HERE.parents[1]/'06_Data')
     p.add_argument('--output',type=Path)
-    p.add_argument('--reg-datasets',default='N236,N252',help='N236,N252 ou FULL pour le fichier complet si fourni')
+    p.add_argument('--reg-datasets',default='N236',help='N236,N252 ou FULL pour le fichier complet si fourni')
     p.add_argument('--reg-file',type=Path,help='Fichier de regression personnalise, remplace --reg-datasets')
     p.add_argument('--clf-file',type=Path,help='Par defaut : dataset_258_coherent.xlsx dans --data-dir')
     p.add_argument('--reg-models',default=','.join(REG_MODELS))
@@ -214,7 +214,7 @@ def main():
         for path,label in inputs:
             cases.extend((path,label,'diameter_nm',model,size) for size in sizes for model in reg_models)
     if args.task in ('all','classification'):
-        clf_file=args.clf_file or args.data_dir/'dataset_258_coherent.xlsx'
+        clf_file=args.clf_file or args.data_dir/'dataset_236_plus44.xlsx'
         cases.extend((clf_file,'CLF',target,model,size) for target in targets for size in sizes for model in clf_models)
     if not cases:
         raise ValueError('Aucun calcul demande')

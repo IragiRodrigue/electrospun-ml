@@ -1,18 +1,18 @@
 {
-  "title": "ElectroSpinML: physicochemical modeling of electrospun fiber diameter and morphology",
+  "title": "ElectroSpinML: physicochemical modeling of fiber diameter and morphology in polycaprolactone and gelatin electrospinning",
   "upload_type": "software",
-  "description": "Reproducible seven-model benchmark, archived prepared datasets and local recipe application. Historical response-informed sample selection limits prospective performance claims. See the README and full-cohort audit.",
+  "description": "Seven regressors and GB/SVC morphology classifiers evaluated on the same selected N236 source dataset using 24 inputs and three train–test ratios. Historical response-informed selection limits prospective interpretation. Includes source lineage, metrics, predictions, exact executed search sources and a local recipe application.",
   "creators": [
     {
-      "name": "Iragi Rodrigue Maheshe",
+      "name": "Maheshe, Iragi Rodrigue",
       "affiliation": "Jeonbuk National University"
     },
     {
-      "name": "Kyoungin Kang",
+      "name": "Kang, Kyoungin",
       "affiliation": "Jeonbuk National University"
     },
     {
-      "name": "Chan Hee Park",
+      "name": "Park, Chan Hee",
       "affiliation": "Jeonbuk National University"
     }
   ],

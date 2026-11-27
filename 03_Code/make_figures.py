@@ -73,7 +73,7 @@ save(fig,'Figure_8_candidates','Illustrative bounded candidate conditions genera
 
 fig,ax=plt.subplots(figsize=(10,9),layout='constrained')
 corr=data[FEATURES].corr().to_numpy();im=ax.pcolormesh(corr,cmap='RdBu_r',vmin=-1,vmax=1,edgecolors='white',linewidth=.2)
-ax.set_xticks(np.arange(24)+.5,[ABBR[f] for f in FEATURES],rotation=90,fontsize=8);ax.set_yticks(np.arange(24)+.5,[ABBR[f] for f in FEATURES],fontsize=8);ax.invert_yaxis();fig.colorbar(im,ax=ax,label='Pearson r',fraction=.04)
+ax.set_xticks(np.arange(24)+.5,[ABBR[f] for f in FEATURES],rotation=90,fontsize=8);ax.set_yticks(np.arange(24)+.5,[ABBR[f] for f in FEATURES],fontsize=8);ax.invert_yaxis();colorbar=fig.colorbar(im,ax=ax,label='Pearson r',fraction=.04);colorbar.solids.set_rasterized(False)
 save(fig,'Figure_S2_correlations','Pearson correlations of the 24 retained inputs in N236. This descriptive matrix documents redundancy and was not used as an independent validation of feature selection.')
 
 error_rows=[]

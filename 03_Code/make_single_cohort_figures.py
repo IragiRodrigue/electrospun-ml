@@ -33,7 +33,7 @@ for ax,(key,title) in zip(axes,[('CV_R2','Training-only OOF R²'),('Test_R2','Te
     ax.set_xticks(np.arange(3)+.5,['80/20','70/30','75/25']);ax.set_yticks(np.arange(7)+.5,[m.replace('_',' ') for m in MODELS]);ax.invert_yaxis();ax.set_title(title)
     for y in range(7):
         for x in range(3):ax.text(x+.5,y+.5,f'{arr[y,x]:.3f}',ha='center',va='center',color='white' if arr[y,x]>.76 else '#102b3b',fontsize=9)
-    fig.colorbar(im,ax=ax,label='R²',fraction=.04)
+    colorbar=fig.colorbar(im,ax=ax,label='R²',fraction=.04);colorbar.solids.set_rasterized(False)
 save(fig,'Figure_3_benchmark','Seven fixed-parameter regressors evaluated on the same N236 dataset using 24 inputs and three train–test ratios. Left: pooled five-fold training-only out-of-fold R². Right: test R². The partitions do not constitute independent experimental datasets; historical response-informed selection limits generalization claims.')
 
 fig,axes=plt.subplots(2,2,figsize=(8.7,7.3),layout='constrained')

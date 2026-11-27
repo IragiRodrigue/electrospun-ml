@@ -1,0 +1,22 @@
+[
+  "J. Xue, T. Wu, Y. Dai, Y. Xia, Electrospinning and Electrospun Nanofibers: Methods, Materials, and Applications, Chemical Reviews 119 (2019) 5298-5415. https://doi.org/10.1021/acs.chemrev.8b00593",
+  "D. Ji, Y. Lin, X. Guo, B. Ramasubramanian, R. Wang, N. Radacsi, et al., Electrospinning of nanofibres, Nature Reviews Methods Primers 4 (2024) 1. https://doi.org/10.1038/s43586-023-00278-z",
+  "S.L. Shenoy, W.D. Bates, H.L. Frisch, G.E. Wnek, Role of chain entanglements on fiber formation during electrospinning of polymer solutions: good solvent, non-specific polymer–polymer interaction limit, Polymer 46 (2005) 3372-3384. https://doi.org/10.1016/j.polymer.2005.03.011",
+  "S. De Vrieze, T. Van Camp, A. Nelvig, B. Hagström, P. Westbroek, K. De Clerck, The effect of temperature and humidity on electrospinning, Journal of Materials Science 44 (2009) 1357-1362. https://doi.org/10.1007/s10853-008-3010-6",
+  "M.N. Pervez, W.S. Yeo, M.M.R. Mishu, M.E. Talukder, H. Roy, M.S. Islam, et al., Electrospun nanofiber membrane diameter prediction using a combined response surface methodology and machine learning approach, Scientific Reports 13 (2023) 9679. https://doi.org/10.1038/s41598-023-36431-7",
+  "S. Sukpancharoen, T. Wijakmatee, T. Katongtung, K. Ponhan, N. Rattanachoung, S. Khojitmate, Data-driven prediction of electrospun nanofiber diameter using machine learning: A comprehensive study and web-based tool development, Results in Engineering 24 (2024) 102826. https://doi.org/10.1016/j.rineng.2024.102826",
+  "M. Mahdian, T. Stummer, N. Sepsik, F. Ender, D. Balogh-Weiser, T. Pardy, Cogni-e-SpinDB 1.0: Open Dataset of Electrospinning Parameter Configurations and Resultant Nanofiber Morphologies, Scientific Data 13 (2026) 201. https://doi.org/10.1038/s41597-025-06520-5",
+  "M. Mahdian, F. Ender, T. Pardy, A surrogate-based inverse design framework for targeted diameter control of electrospun nanofibers, Scientific Reports 16 (2026) 11034. https://doi.org/10.1038/s41598-026-40692-3",
+  "C.M. Hansen, Hansen Solubility Parameters A User’s Handbook, second ed., CRC Press, 2007. https://doi.org/10.1201/9781420006834",
+  "P. Geurts, D. Ernst, L. Wehenkel, Extremely randomized trees, Machine Learning 63 (2006) 3-42. https://doi.org/10.1007/s10994-006-6226-1",
+  "L. Breiman, Random Forests, Machine Learning 45 (2001) 5-32. https://doi.org/10.1023/A:1010933404324",
+  "J.H. Friedman, Greedy function approximation: A gradient boosting machine., The Annals of Statistics 29 (2001) 1189-1232. https://doi.org/10.1214/aos/1013203451",
+  "T. Chen, C. Guestrin, XGBoost, Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining  (2016) 785-794. https://doi.org/10.1145/2939672.2939785",
+  "F. Pedregosa et al., Scikit-learn: Machine learning in Python, Journal of Machine Learning Research 12 (2011) 2825–2830. https://jmlr.org/papers/v12/pedregosa11a.html",
+  "J. Bergstra, Y. Bengio, Random search for hyper-parameter optimization, Journal of Machine Learning Research 13 (2012) 281–305. https://jmlr.org/papers/v13/bergstra12a.html",
+  "G.C. Cawley, N.L.C. Talbot, On over-fitting in model selection and subsequent selection bias in performance evaluation, Journal of Machine Learning Research 11 (2010) 2079–2107. https://jmlr.org/papers/v11/cawley10a.html",
+  "S. Varma, R. Simon, Bias in error estimation when using cross-validation for model selection, BMC Bioinformatics 7 (2006) 91. https://doi.org/10.1186/1471-2105-7-91",
+  "T. Saito, M. Rehmsmeier, The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets, PLOS ONE 10 (2015) e0118432. https://doi.org/10.1371/journal.pone.0118432",
+  "S. Kapoor, A. Narayanan, Leakage and the reproducibility crisis in machine-learning-based science, Patterns 4 (2023) 100804. https://doi.org/10.1016/j.patter.2023.100804",
+  "C. Cortes, V. Vapnik, Support-vector networks, Machine Learning 20 (1995) 273–297. https://doi.org/10.1007/BF00994018"
+]

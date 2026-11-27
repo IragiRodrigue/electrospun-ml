@@ -1,0 +1,19 @@
+{
+  "cases": 42,
+  "max_absolute_difference": {
+    "CV_R2": 0.0,
+    "CV_MAE": 8.526512829121202e-14,
+    "Test_R2": 1.1102230246251565e-16,
+    "Test_MAE": 5.684341886080802e-14,
+    "Test_RMSE": 5.684341886080802e-14
+  },
+  "model_order": [
+    "ETR",
+    "HGB",
+    "RF",
+    "GB",
+    "GB_HUBER",
+    "ADA",
+    "XGB"
+  ]
+}

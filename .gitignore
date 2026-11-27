@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+_qa/
+*.log
+04_Results/optimization_rerun/
+.DS_Store

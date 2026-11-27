@@ -1,0 +1,33 @@
+{
+  "title": "ElectroSpinML: physicochemical modeling of electrospun fiber diameter and morphology",
+  "upload_type": "software",
+  "description": "Reproducible seven-model benchmark, archived prepared datasets and local recipe application. Historical response-informed sample selection limits prospective performance claims. See the README and full-cohort audit.",
+  "creators": [
+    {
+      "name": "Iragi Rodrigue Maheshe",
+      "affiliation": "Jeonbuk National University"
+    },
+    {
+      "name": "Kyoungin Kang",
+      "affiliation": "Jeonbuk National University"
+    },
+    {
+      "name": "Chan Hee Park",
+      "affiliation": "Jeonbuk National University"
+    }
+  ],
+  "keywords": [
+    "electrospinning",
+    "machine learning",
+    "polycaprolactone",
+    "gelatin",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/IragiRodrigue/electrospun-ml",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

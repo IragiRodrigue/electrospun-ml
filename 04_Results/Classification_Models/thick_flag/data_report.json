@@ -1,0 +1,40 @@
+{
+  "source_file": "D:\\ai_ml\\lab_hpo_24\\data\\dataset_258_coherent.xlsx",
+  "target": "thick_flag",
+  "label_source": "diameter_nm",
+  "N_loaded": 258,
+  "N_used": 258,
+  "N_excluded": 0,
+  "group_column": null,
+  "features": [
+    "polymer_total_wv_pct",
+    "collector_distance_cm",
+    "applied_voltage_kv",
+    "flow_rate_ml_h",
+    "temperature_c",
+    "humidity_rh_pct",
+    "field_kv_cm",
+    "solvent_2_ratio",
+    "polymer_1_share",
+    "mix_eps",
+    "mix_bp",
+    "mix_surf",
+    "mix_visc",
+    "mix_dipole",
+    "mix_dens",
+    "mix_hsp_d",
+    "mix_hsp_p",
+    "mix_hsp_h",
+    "hansen_Ra",
+    "pol_mw_kda",
+    "pol_dens",
+    "pol_tg_c",
+    "pol_polyelec",
+    "hsp_hbond_diff"
+  ],
+  "missing_values_in_features": 0,
+  "class_counts": {
+    "0": 218,
+    "1": 40
+  }
+}

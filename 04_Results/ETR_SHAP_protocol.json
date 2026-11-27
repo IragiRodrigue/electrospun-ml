@@ -1,0 +1,14 @@
+{
+  "model": "ETR",
+  "source_cohort": "N236",
+  "split": "80/20",
+  "role": "Test",
+  "N": 48,
+  "features": 24,
+  "shap_version": "0.54.1",
+  "model_output": "log1p(diameter_nm)",
+  "feature_perturbation": "tree_path_dependent",
+  "expected_value": 6.038775089133637,
+  "max_additivity_error": 6.661338147750939e-14,
+  "interpretation": "Associations in the fitted log-diameter model; not causal effects or contributions measured in nm."
+}

@@ -1,0 +1,12 @@
+{
+  "N": 236,
+  "diameter_min": 83.0,
+  "diameter_max": 3619.0,
+  "diameter_mean": 566.3122881355932,
+  "diameter_sd": 630.9319217224305,
+  "diameter_median": 422.1,
+  "below500": 159,
+  "atleast1000": 21,
+  "bead_eligible": 231,
+  "bead_positive": 61
+}

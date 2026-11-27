@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this versioned research code and data package."
-title: "ElectroSpinML: physicochemical modeling of electrospun fiber diameter and morphology"
+title: "Machine Learning-Guided Electrospinning Process Design for Biodegradable Polymers Using Hansen Solubility Parameter-Based Polymer-Solvent Descriptors"
 version: "0.1.1"
 date-released: "2026-11-27"
 type: software

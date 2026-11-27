@@ -1,6 +1,6 @@
 # ElectroSpinML — one retained dataset
 
-Reproducible code, data and application for **Physicochemical modeling of fiber diameter and morphology in polycaprolactone and gelatin electrospinning**. Authors: Iragi Rodrigue Maheshe, Kyoungin Kang and Chan Hee Park. Correspondence: biochan@jbnu.ac.kr.
+Reproducible code, data and application for **Machine Learning-Guided Electrospinning Process Design for Biodegradable Polymers Using Hansen Solubility Parameter-Based Polymer-Solvent Descriptors**. Authors: Iragi Rodrigue Maheshe, Kyoungin Kang and Chan Hee Park. Correspondence: biochan@jbnu.ac.kr.
 
 ## Current scope
 

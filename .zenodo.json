@@ -1,5 +1,5 @@
 {
-  "title": "ElectroSpinML: physicochemical modeling of fiber diameter and morphology in polycaprolactone and gelatin electrospinning",
+  "title": "Machine Learning-Guided Electrospinning Process Design for Biodegradable Polymers Using Hansen Solubility Parameter-Based Polymer-Solvent Descriptors",
   "upload_type": "software",
   "description": "Seven regressors and GB/SVC morphology classifiers evaluated on the same selected N236 source dataset using 24 inputs and three train–test ratios. Historical response-informed selection limits prospective interpretation. Includes source lineage, metrics, predictions, exact executed search sources and a local recipe application.",
   "creators": [

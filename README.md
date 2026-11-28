@@ -75,3 +75,8 @@ This repository accompanies a manuscript prepared for submission and does not im
 ## Publication figures and interpretation
 
 The updated figures preserve the laboratory setup and SEM panels. Run `python 03_Code/make_publication_figures.py` to regenerate the experimental/modeling workflow, inverse-design workflow and measured-result plots. The workflow diameter histogram is schematic. Training/test bars are single-partition values without confidence intervals; pooled OOF comparisons remain in Figure S4 and the result tables. Optional Tree SHAP reproduction requires `pip install -r requirements-interpretation.txt` before `python 03_Code/compute_manuscript_interpretation.py`.
+
+
+## Current manuscript figures
+
+The canonical export is `02_Figures/Publication_Final` (Figures 1–12). `python 03_Code/make_flowcharts_hsp.py` generates the main workflow (2), the calculated Hansen diagram (3), the inverse-design decision flowchart (4), and exports the remaining figures under the corresponding numbering. HSP coordinates use the nominal project property table and an observed PCL/chloroform/DMF recipe; the interaction radius R0 is unavailable, so no solubility sphere is fitted. `04_Results/HSP_figure_example.json` records the exact calculation.

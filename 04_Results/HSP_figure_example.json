@@ -1,0 +1,26 @@
+{
+  "source_row_in_modeling_file": 131,
+  "solvent_2_volume_fraction": 0.6115485564304463,
+  "polymer_hsp": [
+    17.0,
+    4.8,
+    8.3
+  ],
+  "solvent_1_hsp": [
+    17.8,
+    3.1,
+    5.7
+  ],
+  "solvent_2_hsp": [
+    17.4,
+    13.7,
+    11.3
+  ],
+  "mixture_hsp": [
+    17.55538057742782,
+    9.58241469816273,
+    9.1246719160105
+  ],
+  "Ra_MPa_half": 4.97849017849745,
+  "radius_R0": "not measured; no solubility sphere fitted"
+}

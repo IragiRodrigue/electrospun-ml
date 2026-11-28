@@ -79,8 +79,8 @@ class ApplicationModels:
             examples.append(dict(label=' / '.join(str(x) for x in family),recipe=r))
         variables=json.loads((Path(__file__).parent/'variable_dictionary.json').read_text(encoding='utf-8'))
         return dict(models=MODELS,features=FEATURES,variables=variables,polymers=list(pol_props),solvents=['None']+list(solvent_props),
-                    examples=examples,fit_scope='Fixed-parameter regression, N236, TRAIN 188 / TEST 48; 24 inputs',
-                    classification_scope='Nested-optimized GB/SVC; N236 source cohort: 231 eligible bead labels and 236 diameter-regime labels',
+                    examples=examples,fit_scope='236 experimental observations; TRAIN 188 / TEST 48; 24 inputs',
+                    classification_scope='Nested-optimized GB/SVC; 231 eligible bead labels and 236 diameter-regime labels',
                     limitations='Response-informed dataset selection and prior test inspection; prospective experimental validation is required.')
 
     def classify(self,X,target,name='GB'):

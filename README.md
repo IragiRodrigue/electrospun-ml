@@ -70,3 +70,8 @@ The 24-input dictionary supplies abbreviations, full definitions and units. Tota
 These are archived prepared PCL, gelatin and blend laboratory records. Uniform per-record diameter-measurement counts and uncertainty estimates are not available. Original photographs and SEM panels are illustrative laboratory images, not experiments validating generated recipes.
 
 This repository accompanies a manuscript prepared for submission and does not imply journal acceptance. See `CITATION.cff` and `PUBLISH_ZENODO.md` for attribution and version archiving. A Zenodo DOI has not yet been assigned. No specific grant funding or competing interests were declared. AI tools assisted code and language preparation; interpretation and submission remain the authors’ responsibility. See `RIGHTS.md` before assigning reuse licenses.
+
+
+## Publication figures and interpretation
+
+The updated figures preserve the laboratory setup and SEM panels. Run `python 03_Code/make_publication_figures.py` to regenerate the experimental/modeling workflow, inverse-design workflow and measured-result plots. The workflow diameter histogram is schematic. Training/test bars are single-partition values without confidence intervals; pooled OOF comparisons remain in Figure S4 and the result tables. Optional Tree SHAP reproduction requires `pip install -r requirements-interpretation.txt` before `python 03_Code/compute_manuscript_interpretation.py`.
